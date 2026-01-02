@@ -79,6 +79,9 @@ code JavaScript
 
     Pierwsza linijka tekstu powinna zmienić kolor na ZIELONY.
 
+
+___________________________________________________________________________________________________________________________________________________________
+
 Welcome to the Android-RE-Training wiki!
 🔍 Challenge: Hidden Secret (Static Analysis - JADX)
 📋 Opis zadania
