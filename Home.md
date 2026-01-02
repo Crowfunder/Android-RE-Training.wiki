@@ -82,7 +82,14 @@ code JavaScript
 
 ___________________________________________________________________________________________________________________________________________________________
 
-Welcome to the Android-RE-Training wiki!
+
+
+
+
+
+
+
+
 🔍 Challenge: Hidden Secret (Static Analysis - JADX)
 📋 Opis zadania
 
