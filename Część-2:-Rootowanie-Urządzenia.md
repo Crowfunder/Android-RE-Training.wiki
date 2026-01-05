@@ -50,7 +50,7 @@ $ cd rootAVD
 Uruchom skrypt patchujący w trybie „FAKEBOOTIMG”. Utworzy on "fałszywy" boot.img na naszym urządzeniu wirtualnym, który będziemy mogli spatchować za pomocą Magiska.
 
 ```
-$ ./rootAVD.sh system-images/android-*/google_apis_playstore/x86_64/ramdisk.img FAKEBOOTIMG
+$ ./rootAVD.sh system-images/android-36.1/google_apis_playstore/x86_64/ramdisk.img FAKEBOOTIMG
 ```
 
 Obserwuj komunikaty w terminalu – może zostać wyświetlona prośba o wybór wersji Magisk. Wybierz "stable".
