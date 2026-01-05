@@ -2,7 +2,7 @@
 ## Opis zadania
 *Podpowiedź: zadanie można zrealizować na obrazie systemu z poprzednich zadań po odblokowania root. Jeśli jednak ktoś chciałby zrealizować to w innej kolejności bądz nie poradził sobie z poprzednimi zadaniami to może skorzystać z specjalnego obrazu przygotowanego do tego zadania.*
 
-**Cel:** Zmienić wartość zmiennej statycznej chall01 w klasie uk.rossmarks.fridalab.challenge_01 na wartość 1.
+**Cel:** Zmienić wartość zmiennej statycznej chall01 w klasie `uk.rossmarks.fridalab.challenge_01` na wartość 1.
 
 **Metoda:** Użycie interaktywnej konsoli Frida (REPL) do wykonania kodu JavaScript bezpośrednio w pamięci RAM aplikacji.
 
