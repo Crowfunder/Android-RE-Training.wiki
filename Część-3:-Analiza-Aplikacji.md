@@ -1,12 +1,9 @@
-# Challenge 1 (Manual Injection)
-## Opis zadania
+## Challenge 1 (Manual Injection)
 *Podpowiedź: zadanie można zrealizować na obrazie systemu z poprzednich zadań po odblokowania root. Jeśli jednak ktoś chciałby zrealizować to w innej kolejności bądz nie poradził sobie z poprzednimi zadaniami to może skorzystać z specjalnego obrazu przygotowanego do tego zadania.*
 
 **Cel:** Zmienić wartość zmiennej statycznej chall01 w klasie `uk.rossmarks.fridalab.challenge_01` na wartość 1.
 
 **Metoda:** Użycie interaktywnej konsoli Frida (REPL) do wykonania kodu JavaScript bezpośrednio w pamięci RAM aplikacji.
-
-## Procedura
 
 ### Krok 1: Przygotowanie środowiska (Sanity Check)
 
@@ -75,13 +72,11 @@ Pierwsza linijka tekstu powinna zmienić kolor na ZIELONY.
 ___________________________________________________________________________________________________________________________________________________________
 
 
-# Challenge 2 : Hidden Secret (Static Analysis - JADX)
-## Opis zadania
+## Challenge 2 : Hidden Secret (Static Analysis - JADX)
 
 **Cel:** Odnaleźć "tajne hasło" (hardcoded password) ukryte w kodzie źródłowym aplikacji Android.
 **Metoda:** Użycie dekompilatora JADX-GUI do odtworzenia kodu Java z pliku binarnego APK i przeprowadzenie analizy statycznej.
 
-## Procedura
 ### Krok 1: Przygotowanie narzędzi
 
 Zanim zaczniesz analizę, musisz uruchomić dekompilator i wczytać plik "ofiary".
