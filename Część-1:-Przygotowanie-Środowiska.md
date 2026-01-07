@@ -9,7 +9,7 @@ Wybierz pobrany plik .ova. Poczekaj, aż importowanie się skończy, a następni
 **Uwaga:** Aby maszyna działała poprawnie na systemach Windows, konieczne jest wykonanie dodatkowych kroków.
 1. W wierszu poleceń Administratora, uruchomić komendę `bcdedit /set hypervisorlaunchtype off`
 2. Pobrać [skrypt DG_Readiness_tool](https://www.microsoft.com/en-us/download/details.aspx?id=53337)
-3. Uruchomić skrypt .ps1 w powershellu Administratora używając: `.\DG_Readiness.ps1 -Disable`
+3. Uruchomić pobrany skrypt .ps1 w powershellu Administratora używając: `.\DG_Readiness.ps1 -Disable`
 4. Zrestartować komputer, potwierdzić wyłączenie składników bezpieczeństwa.
 
 ### Zarządzanie AVD
